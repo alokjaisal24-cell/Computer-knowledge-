@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Computer Knowledge | Aditya Institute – DCA, ADCA, CCC</title>
+  <meta name="description" content="Computer Knowledge – DCA, ADCA, CCC, Computer Basics. Demo class free. 100% practical with lab in Varanasi." />
+  <meta name="keywords" content="Computer Institute, DCA, ADCA, CCC, Tally, Excel, MS Office, Varanasi" />
+  <link rel="icon" href="1000087736.png" />
+  <style>
+    body{font-family:Arial, sans-serif;margin:0;padding:0;background:#f8fafc;color:#0f172a}
+    header,footer{background:#0b1220;color:#fff;padding:10px 20px}
+    .container{width:90%;max-width:1100px;margin:auto}
+    h1,h2,h3{color:#2563eb}
+    .section{padding:40px 0}
+    .card{background:#fff;padding:20px;border-radius:10px;margin-bottom:20px;box-shadow:0 2px 6px rgba(0,0,0,.1)}
+    input,textarea,select{width:100%;padding:10px;margin-top:6px;margin-bottom:12px;border:1px solid #ddd;border-radius:6px}
+    button{background:#2563eb;color:#fff;padding:12px 18px;border:none;border-radius:6px;cursor:pointer}
+    button:hover{background:#1d4ed8}
+    .notes-list li{margin-bottom:8px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Computer Knowledge – Providing by Aditya</h1>
+      <p>ADCA • DCA • CCC | Kumharpura, Phulwariya, Varanasi | 📞 9305066046</p>
+    </div>
+  </header>
+
+  <section class="section" id="courses">
+    <div class="container">
+      <h2>Courses Offered</h2>
+      <div class="card">
+        <h3>ADCA (Advanced Diploma in Computer Application)</h3>
+        <p>Complete computer knowledge including MS Office, Tally, Internet, Programming basics etc.</p>
+      </div>
+      <div class="card">
+        <h3>DCA (Diploma in Computer Application)</h3>
+        <p>Computer fundamentals, MS Office, Internet, Typing and basic applications.</p>
+      </div>
+      <div class="card">
+        <h3>CCC (Course on Computer Concepts)</h3>
+        <p>Essential computer concepts for government and private jobs.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Admission Form -->
+  <section class="section" id="admission">
+    <div class="container">
+      <h2>Admission Form</h2>
+      <div class="card">
+        <form action="https://formspree.io/f/your-id" method="POST">
+          <label>पूरा नाम</label>
+          <input type="text" name="name" required placeholder="अपना नाम लिखें">
+
+          <label>मोबाइल नंबर</label>
+          <input type="text" name="phone" required placeholder="93050xxxxx">
+
+          <label>Email</label>
+          <input type="email" name="email" placeholder="example@gmail.com">
+
+          <label>पता</label>
+          <textarea name="address" rows="2" placeholder="पूरा पता"></textarea>
+
+          <label>कोर्स चुनें</label>
+          <select name="course">
+            <option>ADCA</option>
+            <option>DCA</option>
+            <option>CCC</option>
+          </select>
+
+          <button type="submit">Submit Admission Form</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADCA Notes -->
+  <section class="section" id="notes">
+    <div class="container">
+      <h2>ADCA Notes</h2>
+      <div class="card">
+        <p>यहाँ ADCA कोर्स के सभी महत्वपूर्ण टॉपिक्स के Notes दिए गये हैं:</p>
+        <ul class="notes-list">
+          <li><a href="#">📘 Computer Fundamentals (PDF)</a></li>
+          <li><a href="#">📘 MS Office – Word, Excel, PowerPoint (PDF)</a></li>
+          <li><a href="#">📘 Internet & Email Basics (PDF)</a></li>
+          <li><a href="#">📘 Tally + GST Notes (PDF)</a></li>
+          <li><a href="#">📘 C Programming Basics (PDF)</a></li>
+          <li><a href="#">📘 Web Design – HTML, CSS, JavaScript (PDF)</a></li>
+        </ul>
+        <p><i>आप चाहे तो अपने Notes/PDF अपलोड करके यहाँ लिंक दे सकते हैं।</i></p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>📍 Kumharpura, Phulwariya, Varanasi | 📞 9305066046</p>
+      <p>© <span id="yr"></span> Computer Knowledge – All Rights Reserved</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('yr').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
